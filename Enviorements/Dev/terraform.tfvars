@@ -51,7 +51,7 @@ vms = {
     vm_nsg_name         = "nextop-linux-nsg"
     resource_group_name = "application"
     location            = "South India"
-    size                = "Standard_D2_v4"
+    size                = "Standard_D2s_v5"
 
     admin_username                  = "azureadmin"
     admin_password                  = "dark@123"
